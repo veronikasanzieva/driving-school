@@ -18,4 +18,4 @@
 3. Откройте файл `index.html` в любом современном браузере.
 
 ## Ссылка на Netlify
-(Вставьте сюда ссылку, когда опубликуете сайт на Netlify)
+https://driving-school-draiv.netlify.app/
