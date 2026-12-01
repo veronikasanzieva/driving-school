@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автошкола "Драйв" | Обучение вождению</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="accessibility-panel" role="region" aria-label="Панель доступности">
+        <button id="lang-toggle" aria-label="Switch language">EN / RU</button>
+        <button id="theme-toggle" aria-label="Переключить тему">🌓 Тема</button>
+        <button id="contrast-toggle" aria-label="Включить контрастный режим">🔲 Контраст</button>
+        <button id="font-increase" aria-label="Увеличить шрифт">A+</button>
+        <button id="font-decrease" aria-label="Уменьшить шрифт">A-</button>
+        <button id="speak-btn" aria-label="Озвучить текст страницы">🔊 Озвучить</button>
+    </div>
+
+    <header class="header">
+        <div class="logo" aria-label="Логотип Автошколы Драйв">
+            <span aria-hidden="true">🚗</span> Автошкола "Драйв"
+        </div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+            <span class="menu-toggle__icon"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+            <ul class="nav-links">
+                <li><a href="#hero" data-ru="Главная" data-en="Home">Главная</a></li>
+                <li><a href="#services" data-ru="Услуги" data-en="Services">Услуги</a></li>
+                <li><a href="#projects" data-ru="Проекты" data-en="Projects">Проекты</a></li>
+                <li><a href="#slider-section" data-ru="Галерея" data-en="Gallery">Галерея</a></li>
+                <li><a href="#quiz" data-ru="Тест ПДД" data-en="Quiz">Тест ПДД</a></li>
+                <li><a href="#contacts" data-ru="Контакты" data-en="Contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1 data-ru="Станьте уверенным водителем" data-en="Become a confident driver">Станьте уверенным водителем</h1>
+            <p data-ru="Обучение категориям A, B, C. Современный автопарк, опытные инструкторы." data-en="Training categories A, B, C. Modern fleet, experienced instructors.">Обучение категориям A, B, C. Современный автопарк, опытные инструкторы.</p>
+            <a href="#contacts" class="btn" data-ru="Записаться на обучение" data-en="Sign up for training">Записаться на обучение</a>
+        </section>
+
+        <section id="services" class="services">
+            <h2 data-ru="Наши направления" data-en="Our directions">Наши направления</h2>
+            <div class="tabs" style="margin-top: 30px;">
+                <div class="tablist" role="tablist" style="justify-content: center;">
+                    <button class="tab is-active" role="tab" aria-selected="true" aria-controls="tab-panel-1" tabindex="0">Категория B</button>
+                    <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-2" tabindex="-1">Категория A</button>
+                    <button class="tab" role="tab" aria-selected="false" aria-controls="tab-panel-3" tabindex="-1">Экстрим</button>
+                </div>
+                <div class="tabpanel" id="tab-panel-1" role="tabpanel" tabindex="0">
+                    <article class="card animate-on-scroll visible">
+                        <h3 data-ru="Категория B" data-en="Category B">Категория B</h3>
+                        <p data-ru="Легковые автомобили. 56 часов теории и 56 часов практики." data-en="Passenger cars. 56 hours of theory and 56 hours of practice.">Легковые автомобили. 56 часов теории и 56 часов практики.</p>
+                    </article>
+                </div>
+                <div class="tabpanel" id="tab-panel-2" role="tabpanel" tabindex="0" hidden>
+                    <article class="card animate-on-scroll visible">
+                        <h3 data-ru="Категория A" data-en="Category A">Категория A</h3>
+                        <p data-ru="Мотоциклы. Для тех, кто любит скорость и свободу." data-en="Motorcycles. For those who love speed and freedom.">Мотоциклы. Для тех, кто любит скорость и свободу.</p>
+                    </article>
+                </div>
+                <div class="tabpanel" id="tab-panel-3" role="tabpanel" tabindex="0" hidden>
+                    <article class="card animate-on-scroll visible">
+                        <h3 data-ru="Экстремальное вождение" data-en="Extreme driving">Экстремальное вождение</h3>
+                        <p data-ru="Курс для повышения мастерства на скользкой дороге." data-en="A course to improve skills on slippery roads.">Курс для повышения мастерства на скользкой дороге.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="services">
+            <h2 data-ru="Наши проекты" data-en="Our projects">Наши проекты</h2>
+            <div class="cards-grid">
+                <article class="card animate-on-scroll">
+                    <h3 data-ru="Курс «Город»" data-en="City course">Курс «Город»</h3>
+                    <p data-ru="Интенсив по вождению в плотном городском трафике." data-en="Intensive driving in dense city traffic.">Интенсив по вождению в плотном городском трафике.</p>
+                </article>
+                <article class="card animate-on-scroll">
+                    <h3 data-ru="Курс «Трасса»" data-en="Highway course">Курс «Трасса»</h3>
+                    <p data-ru="Подготовка к дальним поездкам и скоростным участкам." data-en="Preparation for long trips and high-speed sections.">Подготовка к дальним поездкам и скоростным участкам.</p>
+                </article>
+                <article class="card animate-on-scroll">
+                    <h3 data-ru="Курс «Зима»" data-en="Winter course">Курс «Зима»</h3>
+                    <p data-ru="Зимнее вождение: гололёд, снег, экстренное торможение." data-en="Winter driving: ice, snow, emergency braking.">Зимнее вождение: гололёд, снег, экстренное торможение.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="slider-section" class="slider-section">
+            <h2 data-ru="Наш автопарк" data-en="Our fleet">Наш автопарк</h2>
+            <div class="slider-container" id="fleet-slider">
+                <div class="slider-track" id="slider-track">
+                    <div class="slide"><img src="car1.jpg" alt="Автомобиль 1"></div>
+                    <div class="slide"><img src="car2.jpg" alt="Автомобиль 2"></div>
+                    <div class="slide"><img src="car3.jpg" alt="Автомобиль 3"></div>
+                </div>
+                <button class="slider-btn prev" id="prev-btn" aria-label="Предыдущий слайд">&#10094;</button>
+                <button class="slider-btn next" id="next-btn" aria-label="Следующий слайд">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-section">
+            <h2 data-ru="Проверьте свои знания ПДД" data-en="Test your traffic rules knowledge">Проверьте свои знания ПДД</h2>
+            <div class="quiz-container" id="quiz-container"></div>
+            <button id="check-quiz-btn" class="btn" data-ru="Проверить результат" data-en="Check result">Проверить результат</button>
+            <p id="quiz-result" aria-live="polite"></p>
+        </section>
+
+        <section id="contacts" class="contacts">
+            <h2 data-ru="Записаться на обучение" data-en="Sign up for training">Записаться на обучение</h2>
+            
+            <form action="https://formsubmit.co/veronikasanzieva@gmail.com" method="POST" class="netlify-form">
+                <input type="hidden" name="_subject" value="Новая заявка в автошколу!">
+                <input type="hidden" name="_captcha" value="false">
+                <p>
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+
+            <div style="margin-top: 40px;">
+                <p style="font-weight: 600; margin-bottom: 15px;">Остались вопросы? Напишите мне лично!</p>
+                <button class="btn" id="open-contact-modal" style="background: var(--primary-color); box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);">Написать мне</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Автошкола "Драйв". Все права защищены.</p>
+    </footer>
+
+    <button id="scroll-to-top" class="scroll-top" title="Наверх" aria-label="Наверх">&#8679;</button>
+
+    <div id="contact-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+        <div class="modal-content">
+            <span class="close-btn" id="close-contact-modal" role="button" tabindex="0" aria-label="Закрыть окно">&times;</span>
+            <h2 id="contact-modal-title">Написать мне</h2>
+            <p style="margin-bottom: 20px;">Если у вас есть вопросы по обучению, напишите мне в личные сообщения ВКонтакте:</p>
+            <a href="https://vk.com/sanzhievvva8" target="_blank" rel="noopener noreferrer" class="btn" style="display: inline-block; text-decoration: none;">Перейти в ВК</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
