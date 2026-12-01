@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Компоненты | Автошкола "Драйв"</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="components-page">
+
+    <header class="header">
+        <div class="logo"><span aria-hidden="true">🚗</span> Компоненты</div>
+        <nav aria-label="Навигация по странице компонентов">
+            <ul class="nav-links">
+                <li><a href="index.html">← На главную</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="components-main">
+
+        <h1>Библиотека компонентов</h1>
+
+        <!-- ========== КОМПОНЕНТ 1: БУРГЕР-МЕНЮ ========== -->
+        <section class="component-demo" aria-labelledby="burger-title">
+            <h2 id="burger-title">1. Мобильное меню-бургер</h2>
+            <p class="hint">Сузьте окно &lt; 700px и нажмите кнопку — меню выезжает, иконка становится крестиком.</p>
+
+            <header class="demo-header">
+                <a href="#" class="logo">Цыренов Артур</a>
+                <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+                    <span class="menu-toggle__icon"></span>
+                </button>
+                <nav id="site-nav" class="site-nav" aria-label="Демо-меню">
+                    <a href="#about">Обо мне</a>
+                    <a href="#skills">Навыки</a>
+                    <a href="#projects">Проекты</a>
+                    <a href="#contacts">Контакты</a>
+                </nav>
+            </header>
+        </section>
+
+        <!-- ========== КОМПОНЕНТ 2: МОДАЛЬНОЕ ОКНО ========== -->
+        <section class="component-demo" aria-labelledby="modal-demo-title">
+            <h2 id="modal-demo-title">2. Модальное окно</h2>
+            <p class="hint">Открывается по кнопке. Закрывается по Escape, клику на фон и кнопке ×. Фокус переносится внутрь и возвращается назад.</p>
+            <button class="btn" data-open-modal="#demo-modal">Открыть модалку</button>
+        </section>
+
+        <!-- ========== КОМПОНЕНТ 3: СЛАЙДЕР ========== -->
+        <section class="component-demo" aria-labelledby="slider-demo-title">
+            <h2 id="slider-demo-title">3. Слайдер (бесконечный + автопрокрутка)</h2>
+            <p class="hint">Автопрокрутка каждые 5 секунд, пауза при наведении и фокусе. Листается по кругу.</p>
+
+            <div class="slider-container" id="demo-slider">
+                <div class="slider-track" id="demo-slider-track">
+                    <div class="slide demo-slide"><div class="slide-content">Слайд 1</div></div>
+                    <div class="slide demo-slide"><div class="slide-content">Слайд 2</div></div>
+                    <div class="slide demo-slide"><div class="slide-content">Слайд 3</div></div>
+                    <div class="slide demo-slide"><div class="slide-content">Слайд 4</div></div>
+                </div>
+                <button class="slider-btn prev" id="demo-prev" aria-label="Предыдущий слайд">&#10094;</button>
+                <button class="slider-btn next" id="demo-next" aria-label="Следующий слайд">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- ========== КОМПОНЕНТ 4: ТАБЫ ========== -->
+        <section class="component-demo" aria-labelledby="tabs-demo-title">
+            <h2 id="tabs-demo-title">4. Вкладки (табы)</h2>
+            <p class="hint">Стрелки ← → переключают табы. aria-selected отражает активное состояние.</p>
+
+            <div class="tabs">
+                <div class="tablist" role="tablist" aria-label="Информация об автошколе">
+                    <button class="tab is-active" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1" tabindex="0">Описание</button>
+                    <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Характеристики</button>
+                    <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" tabindex="-1">Отзывы</button>
+                </div>
+                <div class="tabpanel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+                    <p>Автошкола «Драйв» обучает категориям A, B, C с 2010 года. Современный автопарк, опытные инструкторы.</p>
+                </div>
+                <div class="tabpanel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+                    <p>56 часов теории, 56 часов практики. Собственный автодром 2 га. 12 учебных автомобилей.</p>
+                </div>
+                <div class="tabpanel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+                    <p>«Сдал с первого раза!» — Иван. «Инструкторы — профессионалы» — Мария. «Лучшая школа в городе» — Пётр.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Модалка для демонстрации -->
+    <div id="demo-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+        <div class="modal-content">
+            <button class="close-btn" data-close-modal aria-label="Закрыть окно">&times;</button>
+            <h2 id="demo-modal-title">Демо-модалка</h2>
+            <p>Это модальное окно. Закройте его клавишей Escape, кликом на фон или кнопкой ×.</p>
+        </div>
+    </div>
+
+    <script src="js/components.js"></script>
+</body>
+</html>
